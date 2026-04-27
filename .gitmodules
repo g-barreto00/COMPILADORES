@@ -1,0 +1,9 @@
+[submodule "e1-g-barreto00"]
+	path = e1-g-barreto00
+	url = https://github.com/MATA61-IC-UFBA/e1-g-barreto00.git
+[submodule "e2-new-g-barreto00"]
+	path = e2-new-g-barreto00
+	url = https://github.com/MATA61-IC-UFBA/e2-new-g-barreto00.git
+[submodule "t1-muzzlechain"]
+	path = t1-muzzlechain
+	url = https://github.com/MATA61-IC-UFBA/t1-muzzlechain.git
